@@ -1,0 +1,35 @@
+# Replace this with your exact tree from Figure 3.
+# Node format:
+# question: qN
+# yes: <subtree>
+# no: <subtree>
+# leaf: <hate_probability>
+question: q3
+no:
+  question: q7
+  no:
+    question: q2
+    no:
+      leaf: 0.10
+    yes:
+      leaf: 0.35
+  yes:
+    question: q9
+    no:
+      leaf: 0.40
+    yes:
+      leaf: 0.62
+yes:
+  question: q9
+  no:
+    question: q7
+    no:
+      leaf: 0.33
+    yes:
+      leaf: 0.49
+  yes:
+    question: q7
+    no:
+      leaf: 0.73
+    yes:
+      leaf: 0.84

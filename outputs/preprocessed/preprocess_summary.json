@@ -1,0 +1,14 @@
+{
+  "mhs": {
+    "total_rows": 135556,
+    "sampled_rows": 1000,
+    "label_0": 500,
+    "label_1": 500
+  },
+  "hatexplain": {
+    "total_rows": 10999,
+    "sampled_rows": 1000,
+    "label_0": 500,
+    "label_1": 500
+  }
+}

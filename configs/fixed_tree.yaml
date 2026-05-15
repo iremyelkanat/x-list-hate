@@ -1,0 +1,125 @@
+question: q3
+no:
+  question: q7
+  no:
+    question: q2
+    no:
+      question: q9
+      no:
+        question: q10
+        no:
+          question: q1
+          no:
+            leaf: 0.01
+          yes:
+            leaf: 0.03
+        yes:
+          question: q1
+          no:
+            leaf: 0.04
+          yes:
+            leaf: 0.03
+      yes:
+        leaf: 0.10
+    yes:
+      question: q9
+      no:
+        question: q4
+        no:
+          question: q5
+          no:
+            question: q1
+            no:
+              leaf: 0.13
+            yes:
+              leaf: 0.09
+          yes:
+            leaf: 0.06
+        yes:
+          question: q5
+          no:
+            leaf: 0.15
+          yes:
+            leaf: 0.13
+      yes:
+        question: q4
+        no:
+          question: q5
+          no:
+            leaf: 0.19
+          yes:
+            leaf: 0.10
+        yes:
+          question: q5
+          no:
+            leaf: 0.29
+          yes:
+            question: q6
+            no:
+              leaf: 0.26
+            yes:
+              leaf: 0.26
+  yes:
+    question: q9
+    no:
+      question: q4
+      no:
+        leaf: 0.23
+      yes:
+        leaf: 0.35
+    yes:
+      question: q5
+      no:
+        question: q4
+        no:
+          leaf: 0.48
+        yes:
+          leaf: 0.62
+      yes:
+        leaf: 0.40
+yes:
+  question: q9
+  no:
+    question: q7
+    no:
+      question: q4
+      no:
+        question: q2
+        no:
+          leaf: 0.18
+        yes:
+          leaf: 0.23
+      yes:
+        leaf: 0.33
+    yes:
+      leaf: 0.49
+  yes:
+    question: q7
+    no:
+      question: q4
+      no:
+        leaf: 0.48
+      yes:
+        question: q5
+        no:
+          leaf: 0.60
+        yes:
+          question: q6
+          no:
+            leaf: 0.52
+          yes:
+            leaf: 0.57
+    yes:
+      question: q5
+      no:
+        question: q4
+        no:
+          leaf: 0.74
+        yes:
+          question: q8
+          no:
+            leaf: 0.79
+          yes:
+            leaf: 0.84
+      yes:
+        leaf: 0.73

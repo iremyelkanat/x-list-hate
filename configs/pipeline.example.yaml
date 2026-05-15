@@ -1,0 +1,27 @@
+provider: ollama  # or openrouter
+model: mistral:7b-instruct
+sample_size: 500
+sample_per_label: 250
+seed: 42
+
+tree_path: configs/fixed_tree.example.yaml
+output_dir: outputs
+cache_path: outputs/cache.json
+
+datasets:
+  - name: mhs
+    source: ucberkeley-dlab/measuring-hate-speech
+    text_column: text
+    label_column: hate_speech_score
+    label_mode: threshold
+    label_threshold: 0.5
+    text_mode: plain
+    split: train
+
+  - name: hatexplain
+    source: hatexplain
+    text_column: post_tokens
+    label_column: annotators
+    label_mode: hatexplain_majority
+    text_mode: join_tokens
+    split: train

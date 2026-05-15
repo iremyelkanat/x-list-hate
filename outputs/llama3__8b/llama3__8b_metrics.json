@@ -1,0 +1,32 @@
+{
+  "mhs": {
+    "auc": 0.858912,
+    "accuracy": 0.805,
+    "f1_macro": 0.800693178902913,
+    "f1_weighted": 0.800693178902913,
+    "precision_macro": 0.8338572885971864,
+    "recall_macro": 0.8049999999999999,
+    "n": 1000
+  },
+  "hatexplain": {
+    "auc": 0.81984,
+    "accuracy": 0.769,
+    "f1_macro": 0.7649665916798174,
+    "f1_weighted": 0.7649665916798174,
+    "precision_macro": 0.7888261846168383,
+    "recall_macro": 0.769,
+    "n": 1000
+  },
+  "overall": {
+    "auc": 0.8398625,
+    "accuracy": 0.787,
+    "f1_macro": 0.7828035473381199,
+    "f1_weighted": 0.7828035473381199,
+    "precision_macro": 0.811038282635177,
+    "recall_macro": 0.787,
+    "n": 2000
+  },
+  "model": {
+    "name": "llama3:8b"
+  }
+}

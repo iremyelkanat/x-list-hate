@@ -1,0 +1,32 @@
+1 - First, we need to perform EDA on the datasets. I think both datasets contain multiple annotations per comment from different annotators, right? Please verify this first.
+For each dataset, compute:
+
+number of unique comments
+number of unique annotators
+average number of annotations per comment
+average number of comments annotated per annotator
+overall label distribution
+For Measuring Hate Speech, only keep the hate speech column and hate speech score. Remove the other subjective tasks and demographic information for now. (edited) 
+[8:23 PM]2- Then, for each comment, compute disagreement-related metrics:
+
+label entropy
+variance
+majority margin
+disagreement rate
+(edited)
+[8:26 PM]3- Next, run xList-Hate on all comments using Llama (vLLM is probably the best option for inference, but this up to you)
+
+For each comment, store:
+q1 ... qn outputs from xList-Hate
+final predicted label
+[8:27 PM]4- Finally, prepare everything in a table like this:
+id | comment | labels (list) | entropy | .... | majority_margin | q1 | ... | qn | prediction
+
+Once we have this, we can analyze correlations between annotator disagreement and xList questions, final prediction, specific question combinations, etc. (edited) 
+[8:28 PM]Don't hesitate to let me know if anything is unclear or you face any errors or questions. (edited) 
+Irem Ecem Yelkanat  [9:00 PM]
+Hey Faeze, are you available on friday for the meeting?
+[9:01 PM]Also I am currently doing eda on 1000 sample subset, is it enough for now?
+Faeze  [9:50 PM]
+Yes, sure, what about Friday at 2pm?
+[9:52 PM]For the second question, please use all datasets in the first step. After that, yes, 500 random unique comments per dataset should be enough.
